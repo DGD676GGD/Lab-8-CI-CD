@@ -1,6 +1,5 @@
-
 import pytest
-from LABA1 import (sort, palindrom, factorial, fibonahi,podstroki, prost, reverse, rim)
+from laba11 import (sort, palindrom, factorial, fibonahi,podstroki, prost, reverse, rim)
 
 # 1) Сортировка
 class TestSort:
